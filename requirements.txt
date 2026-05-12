@@ -1,0 +1,51 @@
+# ARB Bracket Identification System — Python dependencies
+#
+# IMPORTANT: Install torch 2.5.1+cu121 and torchvision BEFORE running pip install -r requirements.txt
+#
+#   pip install torch==2.5.1+cu121 torchvision==0.20.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+#
+# Then install torch-geometric AFTER torch:
+#
+#   pip install torch-geometric
+#
+# Then install the rest:
+#
+#   pip install -r requirements.txt
+
+# Numerical / scientific
+numpy==1.26.4
+scipy==1.13.1
+
+# PDF parsing
+pdfplumber==0.11.4
+pdfminer.six==20231228
+
+# Image processing
+Pillow==10.3.0
+opencv-python==4.9.0.80
+
+# 3D / rendering
+trimesh==4.4.0
+matplotlib==3.9.0
+networkx==3.3
+
+# Vision / language models
+open-clip-torch>=2.24.0
+transformers>=4.40.0
+
+# Web app
+streamlit>=1.35.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+requests>=2.31.0
+python-multipart>=0.0.9
+
+# Utilities
+tqdm==4.66.4
+PyYAML==6.0.1
+
+# YOLO (Ultralytics — includes yolo26 support)
+ultralytics>=8.3.0
+
+# Terminal QR code for mobile access (optional — set TUNNEL_URL env var)
+qrcode>=7.0.0
